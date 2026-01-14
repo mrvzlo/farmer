@@ -1,5 +1,6 @@
 package com.ave.simplestationsfarmer.blockentity;
 
+import com.ave.simplestationscore.CoreConfig;
 import com.ave.simplestationscore.resources.FluidResource;
 import com.ave.simplestationsfarmer.Config;
 import com.ave.simplestationsfarmer.blockentity.handlers.ForagableItemHandler;
@@ -25,7 +26,7 @@ public class ForageFarmerBlockEntity extends BaseFarmerBlockEntity {
 
         speed = 5;
         resources.put(FUEL_SLOT, new OptionalEnergyResource(1));
-        resources.put(FLUID_SLOT, new FluidResource(Fluids.WATER, Config.FLUID_MAX.get(), WaterUsage));
+        resources.put(FLUID_SLOT, new FluidResource(Fluids.WATER, CoreConfig.FLUID_MAX.get(), WaterUsage));
 
         inventory = new ForagableItemHandler(5) {
             @Override

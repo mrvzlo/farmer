@@ -1,5 +1,6 @@
 package com.ave.simplestationsfarmer.blockentity;
 
+import com.ave.simplestationscore.CoreConfig;
 import com.ave.simplestationscore.resources.FluidResource;
 import com.ave.simplestationsfarmer.Config;
 import com.ave.simplestationsfarmer.blockentity.handlers.DarkFarmItemHandler;
@@ -24,7 +25,7 @@ public class DarkFarmerBlockEntity extends BaseFarmerBlockEntity {
         super(Registrations.DARK_FARMER.getEntity(), pos, state);
 
         resources.put(FUEL_SLOT, new OptionalEnergyResource(3));
-        resources.put(FLUID_SLOT, new FluidResource(Fluids.LAVA, Config.FLUID_MAX.get(), LavaUsage));
+        resources.put(FLUID_SLOT, new FluidResource(Fluids.LAVA, CoreConfig.FLUID_MAX.get(), LavaUsage));
 
         inventory = new DarkFarmItemHandler(5) {
             @Override

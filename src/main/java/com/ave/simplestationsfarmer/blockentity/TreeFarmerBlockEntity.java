@@ -1,5 +1,6 @@
 package com.ave.simplestationsfarmer.blockentity;
 
+import com.ave.simplestationscore.CoreConfig;
 import com.ave.simplestationscore.resources.FluidResource;
 import com.ave.simplestationsfarmer.Config;
 import com.ave.simplestationsfarmer.blockentity.handlers.OptionalEnergyResource;
@@ -24,7 +25,7 @@ public class TreeFarmerBlockEntity extends BaseFarmerBlockEntity {
         super(Registrations.TREE_FARMER.getEntity(), pos, state);
 
         resources.put(FUEL_SLOT, new OptionalEnergyResource(6));
-        resources.put(FLUID_SLOT, new FluidResource(Fluids.WATER, Config.FLUID_MAX.get(), WaterUsage));
+        resources.put(FLUID_SLOT, new FluidResource(Fluids.WATER, CoreConfig.FLUID_MAX.get(), WaterUsage));
 
         inventory = new TreeFarmItemHandler(5) {
             @Override

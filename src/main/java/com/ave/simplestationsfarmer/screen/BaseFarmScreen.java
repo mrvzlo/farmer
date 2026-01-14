@@ -3,6 +3,7 @@ package com.ave.simplestationsfarmer.screen;
 import java.util.Arrays;
 import java.util.List;
 
+import com.ave.simplestationscore.CoreConfig;
 import com.ave.simplestationscore.mainblock.BaseStationBlockEntity;
 import com.ave.simplestationscore.screen.BaseStationMenu;
 import com.ave.simplestationscore.screen.BaseStationScreen;
@@ -34,7 +35,7 @@ public abstract class BaseFarmScreen extends BaseStationScreen {
 
         if (UIBlocks.WATER_BAR.isHovered(mouseX - startX, mouseY - startY)) {
             String fluidPart = NumToString.parse(farmer.getFluidResource().get() / 1000f, "B / ")
-                    + NumToString.parse(Config.FLUID_MAX.get() / 1000f, "B");
+                    + NumToString.parse(CoreConfig.FLUID_MAX.get() / 1000f, "B");
             List<Component> waterText = Arrays.asList(getFluidName(),
                     Component.literal(fluidPart));
             gfx.renderComponentTooltip(font, waterText, mouseX, mouseY);
